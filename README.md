@@ -1,4 +1,4 @@
- <img width="100%" src=""C:\Users\Hp\Downloads\banner.svg"" alt="Anureet Kaur – Software Engineer" />
+<img width="100%" src="./banner.svg" alt="Anureet Kaur - Software Engineer" />
 
 # Anureet Kaur
 
