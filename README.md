@@ -1,3 +1,5 @@
+<img width="100%" src="./banner.svg" alt="Anureet Kaur, Software Engineering and Data Science, with an ASCII portrait" />
+
 # Anureet Kaur
 
 **Software Engineering & Data Science** · B.E. CSE (Data Science), Chandigarh University, 2028
