@@ -1,4 +1,4 @@
-<img width="100%" src="./banner.svg" alt="Anureet Kaur, Software Engineering and Data Science, with an ASCII portrait" />
+<img width="100%" src="./banner.svg" alt="" />
 
 # Anureet Kaur
 
