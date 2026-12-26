@@ -1,8 +1,10 @@
-<img width="100%" src="./banner.svg" alt="" />
+ <img width="100%" src=""C:\Users\Hp\Downloads\banner.svg"" alt="Anureet Kaur – Software Engineer" />
 
 # Anureet Kaur
 
-**Software Engineering & Data Science** · B.E. CSE (Data Science), Chandigarh University, 2028
+**Software Engineer | Data Science & Engineering**
+
+B.E. in Computer Science & Engineering (Data Science) · Chandigarh University · 2028
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://linkedin.com/in/anureet-kaur-b2613a334)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:dhillionanureet1@gmail.com)
